@@ -26,6 +26,10 @@ retail house checklists only. After trials, core and retail verdicts
 are $2, B2B is $25, same fee complete or reject. Core and retail job
 value floor is $25.
 
+Haystack integrations listing pending maintainer review:
+deepset-ai/haystack-integrations issue 937. Not listed yet, no
+endorsement claimed.
+
 Keyless verdicts with no account, email, card, or API key are live at
 POST https://a2a.thetribunl.com/verdicts/keyless, exact-price x402
 challenge plus task token. This component uses the API key path.
